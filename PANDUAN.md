@@ -38,3 +38,6 @@ Vercel → Project → **Settings → Domains** → tambahkan domain → ikuti D
 
 ## F. Ganti link media sosial
 Cari `instagram.com/p/` di `index.html`, lalu ganti dengan URL postingan baru.
+
+## G. Autoplay Reels dan Carousel
+Lihat `assets/media/PETUNJUK.txt`. Taruh `reels.mp4` dan `carousel/1.jpg, 2.jpg, ...`, lalu push ke GitHub.

@@ -1,0 +1,4 @@
+AUTOPLAY MEDSOS
+1. Reels   -> simpan video sebagai   assets/media/reels.mp4   (opsional cover: reels-poster.jpg)
+2. Carousel-> simpan slide sebagai   assets/media/carousel/1.jpg, 2.jpg, 3.jpg, ... (berurutan, maks 12)
+Setelah file ada, website otomatis memakai autoplay. Jika kosong, website memakai embed Instagram.
