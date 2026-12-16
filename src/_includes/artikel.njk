@@ -1,0 +1,27 @@
+---
+layout: base.njk
+---
+<div class="art-head"><div class="wrap">
+  <a class="back" href="/">← Kembali ke beranda</a><br>
+  <span class="tag">Artikel {{ kategori | capitalize }}</span>
+  <h1>{{ title }}</h1>
+  <p class="meta">{{ date | tglID }} &nbsp;·&nbsp; {{ menit_baca }} menit baca &nbsp;·&nbsp; {{ site.nama }}</p>
+</div></div>
+{% if sampul.length > 1 %}
+<figure class="art-cover cover-duo">
+  {% for s in sampul %}<figure><img src="{{ s.gambar }}" alt="{{ s.alt }}">{% if s.label %}<figcaption>{{ s.label }}</figcaption>{% endif %}</figure>{% endfor %}
+</figure>
+{% elif sampul.length == 1 %}
+<figure class="art-cover"><img src="{{ sampul[0].gambar }}" alt="{{ sampul[0].alt }}"></figure>
+{% endif %}
+
+<article class="article">
+{% for b in blok %}{% include "blok.njk" %}{% endfor %}
+</article>
+
+{% if baca_juga %}{% for p in collections.semua %}{% if p.fileSlug == baca_juga %}
+<div class="more-read"><div class="wrap">
+  <h3>Baca juga: {{ p.data.title }}</h3>
+  <a class="btn" href="{{ p.url }}">Baca selengkapnya <span aria-hidden="true">→</span></a>
+</div></div>
+{% endif %}{% endfor %}{% endif %}
