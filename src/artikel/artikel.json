@@ -1,5 +1,0 @@
-{
-  "layout": "artikel.njk",
-  "tags": ["artikel"],
-  "permalink": "{{ page.fileSlug }}.html"
-}
