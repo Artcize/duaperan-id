@@ -250,12 +250,14 @@ blockquote.q cite{font-style:normal;font-size:.72rem;font-weight:800;letter-spac
 
 /* === Transparansi AI === */
 .ai-note-wrap{background:var(--paper);padding:16px 0 0}
-.ai-note{display:flex;align-items:center;gap:16px;text-decoration:none;background:var(--white);border:1px solid var(--sand);border-left:5px solid var(--m900);border-radius:16px;padding:14px 20px;box-shadow:0 10px 24px -18px rgba(86,28,36,.5);transition:.2s}
-.ai-note:hover{transform:translateY(-2px);border-color:var(--m700)}
-.ai-badge{flex:none;display:grid;place-items:center;width:42px;height:42px;border-radius:12px;background:var(--m900);color:var(--cream);font:800 .8rem var(--sans);letter-spacing:.08em}
-.ai-note span:nth-child(2){font-size:.86rem;color:var(--muted);line-height:1.55}
-.ai-note b{color:var(--m900);display:block;font-size:.92rem}
-.ai-note u{color:var(--m700);font-weight:700;text-underline-offset:3px;white-space:nowrap}
+.ai-note{display:flex;align-items:center;gap:16px;text-decoration:none;background:#D62828;border:2px solid #A71D1D;border-radius:16px;padding:16px 22px;box-shadow:0 14px 28px -14px rgba(214,40,40,.65);transition:.2s;position:relative;overflow:hidden}
+.ai-note::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,transparent 0 14px,rgba(255,255,255,.06) 14px 28px);pointer-events:none}
+.ai-note:hover{transform:translateY(-2px);background:#C21F1F}
+.ai-badge{position:relative;flex:none;display:grid;place-items:center;width:46px;height:46px;border-radius:12px;background:#fff;color:#C21F1F;font:800 .9rem var(--sans);letter-spacing:.06em}
+.ai-note span:nth-child(2){position:relative;font-size:.88rem;color:#fff;line-height:1.55}
+.ai-note b{color:#fff;display:block;font-size:1rem;margin-bottom:2px}
+.ai-note u{color:#fff;font-weight:800;text-underline-offset:3px;white-space:nowrap;background:rgba(0,0,0,.18);padding:2px 10px;border-radius:99px;text-decoration:none;display:inline-block;margin-top:4px}
+.ai-note:focus-visible{outline:3px solid #fff;outline-offset:3px}
 .ai-section{margin-top:44px;scroll-margin-top:90px}
 .ai-section h2{font-size:clamp(1.6rem,3vw,2.1rem);margin:0 0 14px}
 .ai-split{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:22px 0}
